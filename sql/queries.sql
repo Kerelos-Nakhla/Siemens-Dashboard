@@ -1,0 +1,16 @@
+-- Siemens-Dashboard: SQL practice queries
+-- ============================================================
+--
+-- Status: intentionally empty. The queries are being written.
+--
+-- What belongs in this file:
+--   One query per numbered question in sql/README.md, in the same order,
+--   each preceded by a comment that states the question and what the
+--   result should show. Keep the joins explicit (fact.*_key = dim.*_key)
+--   and keep at least one data-quality check among them.
+--
+-- Schema: the tables are the workbooks in ../Data/, one table per file.
+--   dim_business_travel, dim_department, dim_education, dim_employee, dim_job, fact_attrition
+--
+-- Load the workbooks as tables in any SQL engine (DuckDB, SQLite,
+-- SQL Server, PostgreSQL) before running anything here.
